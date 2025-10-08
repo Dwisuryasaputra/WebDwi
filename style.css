@@ -1,0 +1,156 @@
+/* Gaya dasar */
+body {
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    background-color: #f4f6f8;
+    color: #333;
+    transition: 0.3s;
+}
+
+/* Header */
+header {
+    background-color: #0077cc;
+    color: white;
+    text-align: center;
+    padding: 30px 10px;
+    position: relative;
+}
+
+#darkModeBtn {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    background: white;
+    color: #0077cc;
+    border: none;
+    padding: 8px 14px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+/* Navigasi */
+nav {
+    background-color: #005fa3;
+    text-align: center;
+}
+
+nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+nav li {
+    display: inline-block;
+    margin: 0 15px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 10px;
+}
+
+nav a.active, nav a:hover {
+    text-decoration: underline;
+}
+
+/* Konten */
+main {
+    padding: 20px;
+}
+
+.konten {
+    background-color: white;
+    margin-bottom: 20px;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+.galeri {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+}
+
+.galeri img {
+    width: 200px;
+    border-radius: 8px;
+}
+
+/* Form Kontak */
+.form-kontak {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.form-kontak input, 
+.form-kontak textarea {
+    padding: 10px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    width: 100%;
+}
+
+.form-kontak button {
+    background-color: #0077cc;
+    color: white;
+    border: none;
+    padding: 10px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.form-kontak button:hover {
+    background-color: #005fa3;
+}
+
+/* Footer */
+footer {
+    background-color: #0077cc;
+    color: white;
+    text-align: center;
+    padding: 15px 0;
+}
+
+/* Dark Mode */
+body.dark {
+    background-color: #121212;
+    color: #e4e4e4;
+}
+
+body.dark header {
+    background-color: #222;
+}
+
+body.dark nav {
+    background-color: #333;
+}
+
+body.dark .konten {
+    background-color: #1f1f1f;
+}
+
+body.dark #darkModeBtn {
+    background: #333;
+    color: white;
+}
+
+/* Responsif */
+@media (max-width: 600px) {
+    nav li {
+        display: block;
+        margin: 8px 0;
+    }
+
+    #darkModeBtn {
+        position: static;
+        margin-top: 10px;
+    }
+}
